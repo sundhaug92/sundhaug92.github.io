@@ -3,11 +3,6 @@ layout: page
 title: Ubuntu 26.10, default packages and their dependencies
 ---
 
-<script type="module">
-  import mermaid from 'https://jsdelivr.net';
-  mermaid.initialize({ startOnLoad: true });
-</script>
-
 Inspired by the anacron backdoor, here's an overview of the packages installed by default in Ubuntu 26.04; Server, Desktop, and Minimal.
 
 Script:
